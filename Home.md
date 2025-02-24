@@ -51,14 +51,11 @@ https://github.com/GFW-knocker/MahsaNG
 
 <br>
 
-# SSLSpeedy
+#  jjqqkk助手
 
 > win10，Androdi版+Chrome浏览器，狐猴浏览器，Yandex browers<br>
 VPNSO为您提供快速方便安全的互联网访问通道
 ```
-https://socksoso.com/
-glassesvip
-7个8
 
 jjqqkk助手
 github.com/jjqqkk/jjqqkk
